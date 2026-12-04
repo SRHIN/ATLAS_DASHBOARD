@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nigeria Climate-Health Risk Atlas: state climate-health risk index and LGA exposure and access profiles.">
+<meta name="color-scheme" content="light dark">
+<title>Nigeria Climate-Health Risk Atlas</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Cpath d='M16 6c4 5 7 8.500 7 12a7 7 0 0 1-14 0c0-3.500 3-7 7-12z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+<script src="config.js"></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="side" id="side" aria-label="Primary">
+    <a class="brand" href="#overview"><span class="logo" aria-hidden="true"></span><span><b>Climate-Health<br>Risk Atlas</b><small>Nigeria</small></span></a>
+    <nav id="nav" aria-label="Pages"></nav>
+    <p class="side-foot">Every dataset is shown only at the level it is published. No state figure is split to LGAs.</p>
+  </aside>
+  <div class="content">
+    <header class="top">
+      <button class="icon-btn menu" id="menu" aria-label="Open navigation" aria-controls="side" aria-expanded="false">&#9776;</button>
+      <form id="askf" role="search" aria-label="Ask the Atlas">
+        <input id="askq" type="search" placeholder="Ask the Atlas, e.g. Which states had the highest flood exposure for under-fives?" aria-label="Question">
+        <button class="btn" type="submit">Ask</button>
+      </form>
+      <span class="badge demo" title="Replace with real data via backend/pipeline">Default data</span>
+    </header>
+    <section id="ask-result" aria-live="polite"></section>
+    <main id="main" tabindex="-1"></main>
+    <footer class="foot" id="foot"></footer>
+  </div>
+</div>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<dialog id="dlg"></dialog>
+</body>
+</html>
